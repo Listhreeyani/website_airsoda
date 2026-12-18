@@ -10,4 +10,7 @@ untuk warna teal
 dan aturan validasi khusus no  hp di awali dengan 08 sampai 13 digit 
 untuk  fitur kreativ kalkulator biaya degan diskon bertingkat 
 
+sudah  melakukan observasi pada  tgl 18/12/2026
+pukul 11.30 wib
+
           
