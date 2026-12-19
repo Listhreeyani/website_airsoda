@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beranda | Air Soda Tarutung</title>
+  <meta name="description" content="Wisata Pemandian Air Soda Tarutung di Desa Parbubu, Tapanuli Utara: mata air alami yang bergelembung seperti soda.">
+  <link rel="icon" href="assets/img/favicon.jpeg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/gaya.css">
+  <script>document.documentElement.className = "js";</script>
+</head>
+<body>
+  <a class="lompat" href="#konten">Lompat ke konten</a>
+  <header class="header-situs">
+    <div class="wadah baris-header">
+      <a class="logo" href="index.html"><img src="assets/img/logo.jpg" alt="Logo Air Soda Tarutung" width="48" height="48"><span>Air Soda Tarutung</span></a>
+      <nav class="navigasi" id="menu-utama" aria-label="Menu utama">
+        <ul class="daftar-menu">
+          <li><a href="index.html" aria-current="page">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="detail.html">Detail</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="fitur.html">Kalkulator</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+      <div class="kontrol-header">
+        <button class="tombol-kecil tombol-menu" type="button" aria-expanded="false" aria-controls="menu-utama">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten">
+
+    <section class="hero">
+      <div class="gelembung-hero" aria-hidden="true">
+        <span style="--k:62%;--s:16px;--d:9s;--t:0s"></span>
+        <span style="--k:70%;--s:24px;--d:12s;--t:2s"></span>
+        <span style="--k:78%;--s:12px;--d:8s;--t:4s"></span>
+        <span style="--k:85%;--s:32px;--d:14s;--t:1s"></span>
+        <span style="--k:92%;--s:20px;--d:10s;--t:6s"></span>
+        <span style="--k:55%;--s:12px;--d:11s;--t:7s"></span>
+        <span style="--k:66%;--s:40px;--d:16s;--t:3s"></span>
+        <span style="--k:88%;--s:14px;--d:9s;--t:8s"></span>
+      </div>
+      <div class="wadah hero-isi">
+        <div class="hero-teks">
+          <h1>Air Soda Tarutung, mata air yang berbuih alami</h1>
+          <p class="slogan">Berendam di mata air alami yang rasanya seperti soda, di Desa Parbubu, Tapanuli Utara.</p>
+          <a class="tombol" href="katalog.html">Jelajahi tempat ini</a>
+        </div>
+        <img class="hero-foto" src="assets/img/hero.jpg" alt="Kolam Pemandian Air Soda Tarutung dengan air bergelembung dan sawah di belakangnya" width="800" height="600">
+      </div>
+    </section>
+
+    <section class="bagian bagian-teal" aria-labelledby="judul-keunggulan">
+      <div class="wadah">
+        <h2 id="judul-keunggulan" class="judul-bagian">Kenapa tempat ini istimewa</h2>
+        <div class="tiga-kolom">
+          <article class="keunggulan"><h3>Hanya dua di dunia</h3><p>Pemandian air soda alami seperti ini disebut hanya ada di Tarutung dan di Venezuela.</p></article>
+          <article class="keunggulan"><h3>Aek Rara, air merah</h3><p>Warga menyebutnya Aek Rara. Dalam bahasa Batak Toba, aek berarti air dan rara berarti merah.</p></article>
+          <article class="keunggulan"><h3>Dekat pusat kota</h3><p>Lokasinya di Desa Parbubu, sekitar satu kilometer dari pusat Kota Tarutung.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bagian" aria-labelledby="judul-unggulan">
+      <div class="wadah">
+        <h2 id="judul-unggulan" class="judul-bagian">Yang bisa kamu temui di sana</h2>
+        <div class="grid-kartu" id="daftar-unggulan"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-situs">
+    <div class="wadah isi-footer">
+      <div>
+        <p><strong>Pemandian Air Soda Tarutung</strong></p>
+        <p>Desa Parbubu, Kec. Tarutung, Kab. Tapanuli Utara, Sumatera Utara</p>
+        <p>Jam buka: 08.00-18.00 (hari libur 08.00-21.00)</p>
+      </div>
+      <div>
+        <p>Proyek UAS Pemrograman Web, Semester 3</p>
+        <p>&copy; 2026 Listhreeyani Siahaan dan Jose Noventus L Tobing</p>
+      </div>
+    </div>
+  </footer>
+  <script src="data/katalog.js"></script>
+  <script src="assets/js/umum.js"></script>
+  <script src="assets/js/beranda.js"></script>
+</body>
+</html>
